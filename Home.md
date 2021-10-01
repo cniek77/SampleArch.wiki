@@ -1,1 +1,3 @@
-# Welcome to the SampleArchitecture Repositry# 
+# Welcome to the SampleArchitecture Repositry
+
+This repositry contains...
